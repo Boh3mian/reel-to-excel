@@ -1,0 +1,6 @@
+yt-dlp
+faster-whisper
+openpyxl
+requests
+imageio-ffmpeg
+numpy
